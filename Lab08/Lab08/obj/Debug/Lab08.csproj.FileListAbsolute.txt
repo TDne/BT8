@@ -1,0 +1,15 @@
+D:\C#\Lab08\Lab08\bin\Debug\Lab08.exe.config
+D:\C#\Lab08\Lab08\bin\Debug\Lab08.exe
+D:\C#\Lab08\Lab08\bin\Debug\Lab08.pdb
+D:\C#\Lab08\Lab08\bin\Debug\EntityFramework.dll
+D:\C#\Lab08\Lab08\bin\Debug\EntityFramework.SqlServer.dll
+D:\C#\Lab08\Lab08\bin\Debug\EntityFramework.xml
+D:\C#\Lab08\Lab08\bin\Debug\EntityFramework.SqlServer.xml
+D:\C#\Lab08\Lab08\obj\Debug\Lab08.csproj.AssemblyReference.cache
+D:\C#\Lab08\Lab08\obj\Debug\Lab08.frmStudent.resources
+D:\C#\Lab08\Lab08\obj\Debug\Lab08.Properties.Resources.resources
+D:\C#\Lab08\Lab08\obj\Debug\Lab08.csproj.GenerateResource.cache
+D:\C#\Lab08\Lab08\obj\Debug\Lab08.csproj.CoreCompileInputs.cache
+D:\C#\Lab08\Lab08\obj\Debug\Lab08.csproj.Up2Date
+D:\C#\Lab08\Lab08\obj\Debug\Lab08.exe
+D:\C#\Lab08\Lab08\obj\Debug\Lab08.pdb
